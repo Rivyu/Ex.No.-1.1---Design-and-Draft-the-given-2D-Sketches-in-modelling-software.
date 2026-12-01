@@ -1,7 +1,7 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
-
+## Date:18/09/2026
 To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS
